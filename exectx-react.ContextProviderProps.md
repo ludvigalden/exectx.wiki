@@ -39,7 +39,7 @@ If undefined, the [`defaultContext`](../wiki/exectx-react#defaultcontext) will b
 
 #### Defined in
 
-[exectx-react/src/ContextProvider.tsx:37](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx-react/src/ContextProvider.tsx#L37)
+[exectx-react/src/ContextProvider.tsx:37](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/ContextProvider.tsx#L37)
 
 ___
 
@@ -69,7 +69,7 @@ context will only be re-constructed when the consumed instance change.
 
 #### Defined in
 
-[exectx-react/src/ContextProvider.tsx:43](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx-react/src/ContextProvider.tsx#L43)
+[exectx-react/src/ContextProvider.tsx:43](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/ContextProvider.tsx#L43)
 
 ___
 

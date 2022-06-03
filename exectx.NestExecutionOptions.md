@@ -30,7 +30,7 @@ The same instance will be returned if defined.
 
 #### Defined in
 
-[exectx/src/nestExecution.ts:54](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestExecution.ts#L54)
+[exectx/src/nestExecution.ts:54](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestExecution.ts#L54)
 
 ___
 
@@ -43,7 +43,7 @@ which will be used to construct the nested execution if `child` is null.
 
 #### Defined in
 
-[exectx/src/nestExecution.ts:59](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestExecution.ts#L59)
+[exectx/src/nestExecution.ts:59](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestExecution.ts#L59)
 
 ___
 
@@ -55,4 +55,4 @@ Parent(s) to inherit cancellation state from.
 
 #### Defined in
 
-[exectx/src/nestExecution.ts:49](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestExecution.ts#L49)
+[exectx/src/nestExecution.ts:49](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestExecution.ts#L49)

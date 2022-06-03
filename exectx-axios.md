@@ -40,7 +40,7 @@ A promise that resolves the axios response.
 
 #### Defined in
 
-[exectx-axios/src/axiosExecutionRequest.ts:14](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx-axios/src/axiosExecutionRequest.ts#L14)
+[exectx-axios/src/axiosExecutionRequest.ts:14](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-axios/src/axiosExecutionRequest.ts#L14)
 
 ___
 
@@ -64,4 +64,4 @@ The cancel token to be used with {@linkcode axios}.
 
 #### Defined in
 
-[exectx-axios/src/createAxiosCancelTokenSource.ts:10](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx-axios/src/createAxiosCancelTokenSource.ts#L10)
+[exectx-axios/src/createAxiosCancelTokenSource.ts:10](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-axios/src/createAxiosCancelTokenSource.ts#L10)

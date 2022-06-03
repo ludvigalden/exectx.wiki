@@ -77,7 +77,7 @@ Whether the arguments are equal.
 
 #### Defined in
 
-[exectx/src/executionFunc.ts:240](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionFunc.ts#L240)
+[exectx/src/executionFunc.ts:240](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionFunc.ts#L240)
 
 ___
 
@@ -107,7 +107,7 @@ A constructor for a custom  context, which can be specified when nesting context
 
 #### Defined in
 
-[exectx/src/nestContext.ts:116](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestContext.ts#L116)
+[exectx/src/nestContext.ts:116](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L116)
 
 ___
 
@@ -125,7 +125,7 @@ Parent(s) to inherit values and/or cancellation state from.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:98](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestContext.ts#L98)
+[exectx/src/nestContext.ts:98](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L98)
 
 ___
 
@@ -148,7 +148,7 @@ type of values of the child context.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:108](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestContext.ts#L108)
+[exectx/src/nestContext.ts:108](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L108)
 
 ___
 
@@ -168,7 +168,7 @@ Listener for when an execution is canceled.
 
 #### Defined in
 
-[exectx/src/Execution.ts:155](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/Execution.ts#L155)
+[exectx/src/Execution.ts:155](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/Execution.ts#L155)
 
 ___
 
@@ -190,7 +190,7 @@ Whether the listener was unsubscribed (not having previously been unsubscribed.)
 
 #### Defined in
 
-[exectx/src/Execution.ts:162](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/Execution.ts#L162)
+[exectx/src/Execution.ts:162](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/Execution.ts#L162)
 
 ___
 
@@ -219,7 +219,7 @@ A constructor for a custom execution, which can be specified when nesting execut
 
 #### Defined in
 
-[exectx/src/nestExecution.ts:67](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestExecution.ts#L67)
+[exectx/src/nestExecution.ts:67](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestExecution.ts#L67)
 
 ___
 
@@ -254,7 +254,7 @@ Whether the executions are equal.
 
 #### Defined in
 
-[exectx/src/executionFunc.ts:230](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionFunc.ts#L230)
+[exectx/src/executionFunc.ts:230](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionFunc.ts#L230)
 
 ___
 
@@ -280,7 +280,7 @@ Function that returns an execution.
 
 #### Defined in
 
-[exectx/src/executionFunc.ts:221](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionFunc.ts#L221)
+[exectx/src/executionFunc.ts:221](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionFunc.ts#L221)
 
 ___
 
@@ -298,7 +298,7 @@ Loosely specifies one or more executions, which can also be undefined or otherwi
 
 #### Defined in
 
-[exectx/src/parseExecutionsArg.ts:24](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/parseExecutionsArg.ts#L24)
+[exectx/src/parseExecutionsArg.ts:24](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/parseExecutionsArg.ts#L24)
 
 ___
 
@@ -332,7 +332,7 @@ Function that receives the passed parameters and an execution as the final param
 
 #### Defined in
 
-[exectx/src/executionFunc.ts:173](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionFunc.ts#L173)
+[exectx/src/executionFunc.ts:173](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionFunc.ts#L173)
 
 ___
 
@@ -351,7 +351,7 @@ Merged values of a nested context.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:92](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestContext.ts#L92)
+[exectx/src/nestContext.ts:92](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L92)
 
 ___
 
@@ -364,7 +364,7 @@ Removes the opportunity to cancel the execution.
 
 #### Defined in
 
-[exectx/src/Execution.ts:150](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/Execution.ts#L150)
+[exectx/src/Execution.ts:150](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/Execution.ts#L150)
 
 ___
 
@@ -392,7 +392,7 @@ The value to pass to the next action unless undefined.
 
 #### Defined in
 
-[exectx/src/executionRun.ts:198](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionRun.ts#L198)
+[exectx/src/executionRun.ts:198](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionRun.ts#L198)
 
 ___
 
@@ -427,7 +427,7 @@ The value to pass to the next action unless undefined.
 
 #### Defined in
 
-[exectx/src/executionRun.ts:190](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionRun.ts#L190)
+[exectx/src/executionRun.ts:190](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionRun.ts#L190)
 
 ___
 
@@ -445,7 +445,7 @@ The return value used by [`executionRun`](../wiki/exectx#executionrun).
 
 #### Defined in
 
-[exectx/src/executionRun.ts:203](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionRun.ts#L203)
+[exectx/src/executionRun.ts:203](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionRun.ts#L203)
 
 ## Functions
 
@@ -482,7 +482,7 @@ The transformed execution func, which accepts an execution as the final optional
 
 #### Defined in
 
-[exectx/src/executionFunc.ts:15](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionFunc.ts#L15)
+[exectx/src/executionFunc.ts:15](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionFunc.ts#L15)
 
 ___
 
@@ -518,7 +518,7 @@ The resolved value, or undefined if the execution was canceled while resolving t
 
 #### Defined in
 
-[exectx/src/executionResolve.ts:18](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionResolve.ts#L18)
+[exectx/src/executionResolve.ts:18](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionResolve.ts#L18)
 
 ___
 
@@ -551,7 +551,7 @@ undefined is returned. Otherwise, the value returned from the last action is ret
 
 #### Defined in
 
-[../exectx/src/executionRun.ts:15](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/executionRun.ts#L15)
+[../exectx/src/executionRun.ts:15](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/executionRun.ts#L15)
 
 ___
 
@@ -584,7 +584,7 @@ The nested execution.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:13](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestContext.ts#L13)
+[exectx/src/nestContext.ts:13](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L13)
 
 ___
 
@@ -616,7 +616,7 @@ The nested execution.
 
 #### Defined in
 
-[exectx/src/nestExecution.ts:11](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/nestExecution.ts#L11)
+[exectx/src/nestExecution.ts:11](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestExecution.ts#L11)
 
 ___
 
@@ -646,4 +646,4 @@ Array of valid executions.
 
 #### Defined in
 
-[exectx/src/parseExecutionsArg.ts:9](https://github.com/ludvigalden/exectx/blob/832bc31/packages/exectx/src/parseExecutionsArg.ts#L9)
+[exectx/src/parseExecutionsArg.ts:9](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/parseExecutionsArg.ts#L9)
