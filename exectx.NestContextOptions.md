@@ -33,7 +33,7 @@ Allows for nesting a pre-constructed context.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:82](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L82)
+[exectx/src/nestContext.ts:82](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L82)
 
 ___
 
@@ -45,7 +45,7 @@ Allows for using a custom constructor for the returned context.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:84](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L84)
+[exectx/src/nestContext.ts:84](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L84)
 
 ___
 
@@ -57,7 +57,7 @@ Other parents to inherit values and/or cancellation state from.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:78](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L78)
+[exectx/src/nestContext.ts:78](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L78)
 
 ___
 
@@ -69,7 +69,7 @@ Parent(s) to inherit values and/or cancellation state from.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:76](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L76)
+[exectx/src/nestContext.ts:76](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L76)
 
 ___
 
@@ -81,7 +81,7 @@ Whether the cancellation-state should not be nested.
 
 #### Defined in
 
-[exectx/src/nestContext.ts:86](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L86)
+[exectx/src/nestContext.ts:86](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L86)
 
 ___
 
@@ -93,4 +93,4 @@ Values to set to the nested context, which will replace values defined in parent
 
 #### Defined in
 
-[exectx/src/nestContext.ts:80](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx/src/nestContext.ts#L80)
+[exectx/src/nestContext.ts:80](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx/src/nestContext.ts#L80)

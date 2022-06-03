@@ -33,4 +33,4 @@ The root [`Context`](../wiki/exectx.Context) that will be nested and consumed by
 
 #### Defined in
 
-[exectx-react/src/createReactContext.ts:34](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/createReactContext.ts#L34)
+[exectx-react/src/createReactContext.ts:34](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/createReactContext.ts#L34)

@@ -1,10 +1,10 @@
-## exectx - v0.0.1
+## exectx
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
 
 ### Modules
 
-- [exectx](../wiki/exectx)
+- [exectx](../wiki/Exports)
 - [exectx-axios](../wiki/exectx-axios)
 - [exectx-react](../wiki/exectx-react)

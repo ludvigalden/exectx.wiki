@@ -32,7 +32,7 @@ The default React context that is used.
 
 #### Defined in
 
-[exectx-react/src/createReactContext.ts:54](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/createReactContext.ts#L54)
+[exectx-react/src/createReactContext.ts:54](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/createReactContext.ts#L54)
 
 ## Functions
 
@@ -61,7 +61,7 @@ Nests the consumed [`Context`](../wiki/exectx.Context) of a React context and pr
 
 #### Defined in
 
-[exectx-react/src/ContextProvider.tsx:14](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/ContextProvider.tsx#L14)
+[exectx-react/src/ContextProvider.tsx:14](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/ContextProvider.tsx#L14)
 
 ___
 
@@ -93,7 +93,7 @@ The created React context.
 
 #### Defined in
 
-[exectx-react/src/createReactContext.ts:15](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/createReactContext.ts#L15)
+[exectx-react/src/createReactContext.ts:15](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/createReactContext.ts#L15)
 
 ___
 
@@ -127,7 +127,7 @@ The consumed context.
 
 #### Defined in
 
-[exectx-react/src/useContext.ts:16](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/useContext.ts#L16)
+[exectx-react/src/useContext.ts:16](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/useContext.ts#L16)
 
 ___
 
@@ -152,7 +152,7 @@ The constructed execution.
 
 #### Defined in
 
-[exectx-react/src/useExecution.ts:12](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/useExecution.ts#L12)
+[exectx-react/src/useExecution.ts:12](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/useExecution.ts#L12)
 
 ___
 
@@ -186,7 +186,7 @@ The transformed execution func, which accepts an execution as the final optional
 
 #### Defined in
 
-[exectx-react/src/useExecutionFunc.ts:20](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/useExecutionFunc.ts#L20)
+[exectx-react/src/useExecutionFunc.ts:20](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/useExecutionFunc.ts#L20)
 
 ___
 
@@ -217,7 +217,7 @@ The constructed execution slot.
 
 #### Defined in
 
-[exectx-react/src/useExecutionSlot.ts:12](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/useExecutionSlot.ts#L12)
+[exectx-react/src/useExecutionSlot.ts:12](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/useExecutionSlot.ts#L12)
 
 ___
 
@@ -251,4 +251,4 @@ The resolved value, or undefined if it's currently being resolved.
 
 #### Defined in
 
-[exectx-react/src/useResolvedValue.ts:20](https://github.com/ludvigalden/exectx/blob/18361dd/packages/exectx-react/src/useResolvedValue.ts#L20)
+[exectx-react/src/useResolvedValue.ts:20](https://github.com/ludvigalden/exectx/blob/c3c1768/packages/exectx-react/src/useResolvedValue.ts#L20)

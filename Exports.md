@@ -1,4 +1,4 @@
-# exectx - v0.0.1
+# exectx
 
 ## Table of contents
 
